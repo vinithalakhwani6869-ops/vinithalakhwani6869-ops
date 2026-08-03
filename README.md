@@ -25,12 +25,15 @@ Everything else here is a work in progress, and I'd rather show that than preten
 ## Tech Stack
 
 Languages: C, C++, HTML/CSS, Javascript, Python
+
 Frameworks & Libraries: React, Node.js, Express, TailwindCSS, FastAPI
+
 Tools & Platforms: Git, Github, VS code, Firebase, Render, Claude, Gemini CLI, Cline, OpenCode, Devin
 
 ## How to Reach Me
 
 LinkedIN : https://www.linkedin.com/in/vinitha-lakhwani-6431a1399
+
 Email : vinithalakhwani.dev@gmail.com
 
 ## Github Stats
