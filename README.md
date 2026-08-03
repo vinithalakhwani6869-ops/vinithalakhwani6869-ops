@@ -1,6 +1,7 @@
 ## Building things that matter
 
 Hey everyone, I'm Vinitha Lakhwani - a Btech student in AI & ML, and this is where I basically dump everything I'm building.
+
 -Pronouns: She/Her
 
 ## What I Do
