@@ -36,18 +36,6 @@ LinkedIN : https://www.linkedin.com/in/vinitha-lakhwani-6431a1399
 
 Email : vinithalakhwani.dev@gmail.com
 
-## Github Stats
-
-![Vinitha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=vinithalakhwani6869-ops&show_icons=true&theme=tokyonight)
-
-## Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vinithalakhwani6869-ops&layout=compact&theme=tokyonight)
-
-## GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=vinithalakhwani6869-ops&theme=tokyonight)
-
 
 
 - ⚡ Fun fact: ...
