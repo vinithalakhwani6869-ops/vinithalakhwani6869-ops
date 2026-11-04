@@ -2,8 +2,6 @@
 
 Hey everyone, I'm Vinitha Lakhwani - a Btech student in AI & ML, and this is where I basically dump everything I'm building.
 
--Pronouns: She/Her
-
 ## What I Do
 
 I like taking ideas past the prototype stage — actual tools people can open, click around, and use. A lot of what you'll find here comes out of hackathons, late-night builds, and just wanting to see if something works.
