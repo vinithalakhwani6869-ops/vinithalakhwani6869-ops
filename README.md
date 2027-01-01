@@ -32,4 +32,4 @@ Tools & Platforms: Git, Github, VS code, Firebase, Render, Claude, Gemini CLI, C
 
 LinkedIN : https://www.linkedin.com/in/vinitha-lakhwani-6431a1399
 
-Email : vinithalakhwani.dev@gmail.com
+Email : vinithalakhwani002@gmail.com
